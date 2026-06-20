@@ -1,0 +1,18 @@
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Ambientes Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editores
+.vscode/
+.idea/
+
+# Backups locais de banco de dados (mantemos apenas o .db versionado intencionalmente)
+*.db-journal
+*.db-wal
+*.db-shm
